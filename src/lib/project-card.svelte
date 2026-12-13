@@ -29,7 +29,7 @@
 				/>
 			{:else}
 				<span
-					class="flex size-7 items-center justify-center border border-current font-display text-sm font-bold text-ink"
+					class="flex size-7 items-center justify-center border border-ink font-display text-sm font-bold text-ink"
 					>{project.name.charAt(0)}</span
 				>
 			{/if}
