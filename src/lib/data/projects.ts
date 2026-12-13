@@ -4,12 +4,14 @@ const projects: Project[] = [
 	{
 		name: 'Portfolio',
 		desc: 'portfolio',
+		logo: '/projects/portfolio.svg',
 		techStack: ['Svelte', 'TypeScript'],
 		url: 'https://github.com/rexwithluv/rexwithluv-dev'
 	},
 	{
 		name: 'PtasPoly',
 		desc: 'ptaspoly',
+		logo: '/projects/ptaspoly.svg',
 		techStack: ['Python', 'FastAPI', 'MariaDB', 'Svelte', 'TypeScript'],
 		url: 'https://ptaspoly.rexwithluv.dev'
 	},
@@ -22,12 +24,14 @@ const projects: Project[] = [
 	{
 		name: 'Puntada',
 		desc: 'puntada',
+		logo: '/projects/puntada.svg',
 		techStack: ['Svelte', 'TypeScript'],
 		url: 'https://puntada.rexwithluv.dev'
 	},
 	{
 		name: 'Chuvasqueiro',
 		desc: 'chuvasqueiro',
+		logo: '/projects/chuvasqueiro.svg',
 		techStack: ['Svelte', 'TypeScript'],
 		url: 'https://rexwithluv.dev/chuvasqueiro'
 	},
@@ -40,6 +44,8 @@ const projects: Project[] = [
 	{
 		name: 'ParkingVigo',
 		desc: 'parking-vigo',
+		logo: '/projects/parking-vigo.png',
+		logoMono: true,
 		techStack: ['Svelte', 'TypeScript', 'Tailwind CSS'],
 		url: 'https://github.com/rexwithluv/parking-vigo'
 	},

@@ -3,6 +3,9 @@ export interface Project {
 	desc: string;
 	techStack: string[];
 	url: string;
+	logo?: string;
+	/** Monochrome black logo: inverted in dark mode so it stays visible. */
+	logoMono?: boolean;
 }
 
 export interface SocialNetwork {

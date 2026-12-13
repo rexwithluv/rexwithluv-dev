@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { base } from '$app/paths';
 	import type { Project } from './interfaces';
 
 	let { project, index }: { project: Project; index: number } = $props();
@@ -15,7 +16,24 @@
 	class="card group flex flex-col p-6"
 >
 	<div aria-hidden="true" class="mb-6 flex items-center justify-between text-xs text-ink-soft">
-		<span>[{String(index + 1).padStart(2, '0')}]</span>
+		<span class="flex items-center gap-3">
+			<span>[{String(index + 1).padStart(2, '0')}]</span>
+			{#if project.logo}
+				<img
+					src={base + project.logo}
+					alt=""
+					width="28"
+					height="28"
+					class="size-7 object-contain"
+					class:logo-mono={project.logoMono}
+				/>
+			{:else}
+				<span
+					class="flex size-7 items-center justify-center border border-ink font-display text-sm font-bold text-ink"
+					>{project.name.charAt(0)}</span
+				>
+			{/if}
+		</span>
 		<span class="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
 			>↗</span
 		>
