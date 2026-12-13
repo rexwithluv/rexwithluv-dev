@@ -24,7 +24,10 @@
 		"mongo-verba": "A minimalist web application for collecting and managing personal quotes.",
 		"parking-vigo": "Track real-time parking availability across Vigo.",
 		"portfolio": "This very portfolio! It also keeps a history of its previous versions.",
-		"chuvasqueiro": "Tells you which Santiago bus to take to reach your destination, and whether you'll get wet on the way."
+		"chuvasqueiro": "Tells you which Santiago de Compostela bus to take to reach your destination, and whether you'll get wet on the way.",
+		"ptaspoly": "A Monopoly-like board game to play with friends from your phone, asynchronously.",
+		"violettagm": "A friend's portfolio of photography and writing.",
+		"puntada": "A completely free and open-source crochet and knitting pattern editor. Create patterns from a photo and follow them row by row."
 	},
 	"soft-skills": {
 		"modular-architecture": {
