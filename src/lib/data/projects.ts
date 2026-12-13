@@ -8,6 +8,24 @@ const projects: Project[] = [
 		url: 'https://github.com/rexwithluv/rexwithluv-dev'
 	},
 	{
+		name: 'PtasPoly',
+		desc: 'ptaspoly',
+		techStack: ['Python', 'FastAPI', 'MariaDB', 'Svelte', 'TypeScript'],
+		url: 'https://ptaspoly.rexwithluv.dev'
+	},
+	{
+		name: 'ViolettaGM',
+		desc: 'violettagm',
+		techStack: ['NodeJS', 'Hono', 'SQLite', 'JavaScript'],
+		url: 'https://violettagm.com'
+	},
+	{
+		name: 'Puntada',
+		desc: 'puntada',
+		techStack: ['Svelte', 'TypeScript'],
+		url: 'https://puntada.rexwithluv.dev'
+	},
+	{
 		name: 'Chuvasqueiro',
 		desc: 'chuvasqueiro',
 		techStack: ['Svelte', 'TypeScript'],

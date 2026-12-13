@@ -24,7 +24,10 @@
 		"mongo-verba": "Unha web minimalista que almacena e mostra citas persoais.",
 		"parking-vigo": "Visualiza en tempo real o número de prazas dispoñibles nos diversos parkings de Vigo.",
 		"portfolio": "Este mesmo portfolio! Ademais, garda un histórico das súas versións anteriores.",
-		"chuvasqueiro": "Dinche que bus de Santiago coller para chegar ao teu destino e se te vas mollar polo camiño."
+		"chuvasqueiro": "Dinche que bus de Santiago de Compostela coller para chegar ao teu destino e se te vas mollar polo camiño.",
+		"ptaspoly": "Xogo de mesa semellante ao Monopoly para xogar coas amigas dende o móbil e de forma asíncrona.",
+		"violettagm": "Portfolio dunha amiga sobre fotografía e escritos.",
+		"puntada": "Editor de patróns de ganchillo e calceta completamente de balde e de código aberto. Permite crear patróns a partir dunha foto e seguilos fila a fila."
 	},
 	"soft-skills": {
 		"modular-architecture": {
