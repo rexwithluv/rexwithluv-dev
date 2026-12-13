@@ -74,6 +74,10 @@
 }
 
 /* In dark mode accents are light, so filled states always use dark text. */
+:root[data-theme='dark'] .logo-mono {
+	filter: invert(1);
+}
+
 :root[data-theme='dark'] [data-color] {
 	--accent-on: var(--color-paper);
 }
