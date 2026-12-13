@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { base } from '$app/paths';
 	import type { Project } from './interfaces';
 
 	let { project, index }: { project: Project; index: number } = $props();
@@ -19,7 +20,7 @@
 			<span>[{String(index + 1).padStart(2, '0')}]</span>
 			{#if project.logo}
 				<img
-					src={project.logo}
+					src={base + project.logo}
 					alt=""
 					width="28"
 					height="28"
