@@ -17,14 +17,14 @@ Las versiones anteriores no se borran: cada una se congela en su imagen de Docke
 
 ## Histórico
 
-### v2 · _rainbow mono_ (en curso)
+### v2 · _rainbow mono_ (desde el 15/11/2026)
 
 Rediseño completo desde cero. Es la versión que se sirve en `/`.
 
 - Estética monoespaciada de terminal.
 - Cada sección tiene su propio color del arcoíris, y la barra superior resalta en la que estás.
 - Accesibilidad según **WCAG 2.2 AA**: contraste, navegación por teclado, gestión del foco y textos en otros idiomas marcados con `lang`.
-- Modo claro y oscuro, también en el favicon `r_` (en curso).
+- Modo claro y oscuro, también en el favicon `r_`.
 
 ### v1 · _indigo_ (congelada el 15/11/2026)
 
