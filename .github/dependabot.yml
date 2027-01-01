@@ -1,0 +1,32 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule: { interval: weekly }
+    groups:
+      npm-minor: { update-types: [minor, patch] }
+    ignore:
+      # Majors que piden migración: mejor como tarea planificada que como PR del bot
+      - dependency-name: 'vite'
+        update-types: [version-update:semver-major]
+      - dependency-name: 'typescript'
+        update-types: [version-update:semver-major]
+      - dependency-name: '@sveltejs/*'
+        update-types: [version-update:semver-major]
+      - dependency-name: '@types/node'
+        update-types: [version-update:semver-major]
+  - package-ecosystem: docker
+    directory: /
+    schedule: { interval: weekly }
+    ignore:
+      # La v1 está congelada a propósito en la imagen 1.0.0
+      - dependency-name: 'rexwithluv/rexwithluv-dev'
+      - dependency-name: 'ghcr.io/rexwithluv/rexwithluv-dev'
+      # Solo versiones LTS de Node (majors pares)
+      - dependency-name: 'node'
+        update-types: [version-update:semver-major]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: weekly }
+    groups:
+      actions: { patterns: ['*'] }
