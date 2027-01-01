@@ -47,7 +47,7 @@ const projects: Project[] = [
 		logo: '/project-icons/parking-vigo.png',
 		logoMono: true,
 		techStack: ['Svelte', 'TypeScript', 'Tailwind CSS'],
-		url: 'https://github.com/rexwithluv/parking-vigo'
+		url: 'https://rexwithluv/parking-vigo'
 	},
 	{
 		name: 'NAGA-FCT',
