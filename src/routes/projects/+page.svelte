@@ -1,9 +1,9 @@
 <script lang="ts">
 	import { _ } from 'svelte-i18n';
-	import projects from '$lib/data/projects';
-	import NextPage from '$lib/next-page.svelte';
-	import PageHeader from '$lib/page-header.svelte';
-	import ProjectCard from '$lib/project-card.svelte';
+	import projects from '#lib/data/projects.ts';
+	import NextPage from '#lib/next-page.svelte';
+	import PageHeader from '#lib/page-header.svelte';
+	import ProjectCard from '#lib/project-card.svelte';
 </script>
 
 <svelte:head>

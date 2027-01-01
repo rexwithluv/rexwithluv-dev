@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { _ } from 'svelte-i18n';
-	import socials from '$lib/data/socials';
-	import NextPage from '$lib/next-page.svelte';
-	import PageHeader from '$lib/page-header.svelte';
+	import socials from '#lib/data/socials.ts';
+	import NextPage from '#lib/next-page.svelte';
+	import PageHeader from '#lib/page-header.svelte';
 
 	const label = (url: string) => url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
 </script>
@@ -23,13 +23,15 @@
 				class="group grid grid-cols-1 gap-1 px-2 py-5 transition-colors hover:bg-[var(--accent-bg)] hover:text-[var(--accent-on)] md:grid-cols-[14rem_1fr_auto] md:items-center"
 			>
 				<span class="font-display text-2xl font-bold md:text-3xl">{link.name}</span>
-				<span class="text-sm break-all text-ink-soft group-hover:text-[var(--accent-on)]"
-					>{label(link.url)}</span
-				>
+				<span class="text-sm break-all text-ink-soft group-hover:text-[var(--accent-on)]">
+					{label(link.url)}
+				</span>
 				<span
 					aria-hidden="true"
-					class="hidden transition-transform group-hover:translate-x-1 md:block">→</span
+					class="hidden transition-transform group-hover:translate-x-1 md:block"
 				>
+					→
+				</span>
 			</a>
 		</li>
 	{/each}

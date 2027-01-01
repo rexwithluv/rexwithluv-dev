@@ -1,4 +1,4 @@
-import { base } from '$app/paths';
+import { base } from '../base';
 import type { Version } from '../interfaces';
 
 const repo = 'https://github.com/rexwithluv/rexwithluv-dev';

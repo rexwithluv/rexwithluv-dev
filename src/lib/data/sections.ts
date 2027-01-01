@@ -1,4 +1,4 @@
-import { base } from '$app/paths';
+import { base } from '../base';
 import type { Section } from '../interfaces';
 
 const sections: Section[] = [

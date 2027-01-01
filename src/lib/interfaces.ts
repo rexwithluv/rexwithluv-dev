@@ -1,9 +1,11 @@
+import type { AssetPath } from '$app/types';
+
 export interface Project {
 	name: string;
 	desc: string;
 	techStack: string[];
 	url: string;
-	logo?: string;
+	logo?: AssetPath;
 	/** Monochrome black logo: inverted in dark mode so it stays visible. */
 	logoMono?: boolean;
 }

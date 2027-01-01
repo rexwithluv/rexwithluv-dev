@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { base } from '$app/paths';
+	import { resolve } from '$app/paths';
 	import { page } from '$app/state';
 	import { _ } from 'svelte-i18n';
 </script>
@@ -14,6 +14,7 @@
 		{$_('not-found.title')}<span class="accent">.</span>
 	</h1>
 	<p class="mt-6 text-lg text-ink-soft">{$_('not-found.body')}</p>
-	<a href={base + '/'} class="card mt-10 inline-block px-5 py-3 text-sm">← {$_('not-found.back')}</a
-	>
+	<a href={resolve('/')} class="card mt-10 inline-block px-5 py-3 text-sm">
+		← {$_('not-found.back')}
+	</a>
 </section>

@@ -20,8 +20,8 @@
 		class="font-display text-2xl font-bold transition-colors group-hover:text-[var(--accent)] md:text-4xl"
 	>
 		{$_(`navbar.${next.id}`).toLowerCase()}
-		<span aria-hidden="true" class="inline-block transition-transform group-hover:translate-x-2"
-			>→</span
-		>
+		<span aria-hidden="true" class="inline-block transition-transform group-hover:translate-x-2">
+			→
+		</span>
 	</span>
 </a>
