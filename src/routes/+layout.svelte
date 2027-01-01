@@ -3,10 +3,10 @@
 	import { page } from '$app/state';
 	import { _, isLoading, locale } from 'svelte-i18n';
 	import '../i18n';
-	import { sectionFor } from '$lib/data/sections';
-	import Footer from '$lib/footer.svelte';
-	import Navbar from '$lib/navbar.svelte';
-	import { initTheme, theme } from '$lib/theme.svelte';
+	import { sectionFor } from '#lib/data/sections.ts';
+	import Footer from '#lib/footer.svelte';
+	import Navbar from '#lib/navbar.svelte';
+	import { initTheme, theme } from '#lib/theme.svelte.ts';
 	import './layout.css';
 
 	let { children } = $props();
@@ -24,9 +24,9 @@
 
 <svelte:head>
 	{#if theme.color}<meta name="theme-color" content={theme.color} />{/if}
-	<link rel="icon" type="image/png" sizes="32x32" href={asset('/favicon-32.png')} />
-	<link rel="icon" type="image/svg+xml" href={asset('/favicon.svg')} />
-	<link rel="apple-touch-icon" href={asset('/apple-touch-icon.png')} />
+	<link rel="icon" type="image/png" sizes="32x32" href={asset('favicon-32.png')} />
+	<link rel="icon" type="image/svg+xml" href={asset('favicon.svg')} />
+	<link rel="apple-touch-icon" href={asset('apple-touch-icon.png')} />
 </svelte:head>
 
 <div data-color={color} class="flex min-h-dvh flex-col">
@@ -34,8 +34,9 @@
 		<a
 			href="#content"
 			class="sr-only z-50 border border-ink bg-paper px-3 py-2 text-sm focus:not-sr-only focus:absolute focus:top-4 focus:left-4"
-			>{$_('ui.skip')}</a
 		>
+			{$_('ui.skip')}
+		</a>
 
 		<Navbar />
 

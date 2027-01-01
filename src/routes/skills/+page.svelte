@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { _ } from 'svelte-i18n';
-	import { hardSkills, softSkills } from '$lib/data/skills';
-	import NextPage from '$lib/next-page.svelte';
-	import PageHeader from '$lib/page-header.svelte';
+	import { hardSkills, softSkills } from '#lib/data/skills.ts';
+	import NextPage from '#lib/next-page.svelte';
+	import PageHeader from '#lib/page-header.svelte';
 </script>
 
 <svelte:head>

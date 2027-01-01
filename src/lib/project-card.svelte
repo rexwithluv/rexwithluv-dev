@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { base } from '$app/paths';
+	import { asset } from '$app/paths';
 	import type { Project } from './interfaces';
 
 	let { project, index }: { project: Project; index: number } = $props();
@@ -20,23 +20,23 @@
 			<span>[{String(index + 1).padStart(2, '0')}]</span>
 			{#if project.logo}
 				<img
-					src={base + project.logo}
+					src={asset(project.logo)}
 					alt=""
 					width="28"
 					height="28"
-					class="size-7 object-contain"
-					class:logo-mono={project.logoMono}
+					class={['size-7 object-contain', project.logoMono && 'logo-mono']}
 				/>
 			{:else}
 				<span
 					class="flex size-7 items-center justify-center border border-ink font-display text-sm font-bold text-ink"
-					>{project.name.charAt(0)}</span
 				>
+					{project.name.charAt(0)}
+				</span>
 			{/if}
 		</span>
-		<span class="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-			>↗</span
-		>
+		<span class="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">
+			↗
+		</span>
 	</div>
 
 	<h2 class="mb-3 font-display text-2xl font-bold tracking-tight">{project.name}</h2>

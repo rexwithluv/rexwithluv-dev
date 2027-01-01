@@ -14,9 +14,9 @@
 	<span>
 		{$_('footer')}
 
-		<span class="accent font-bold" aria-hidden="true">&lt;3</span><span class="sr-only"
-			>{$_('footer-heart')}</span
-		>
+		<span class="accent font-bold" aria-hidden="true">&lt;3</span><span class="sr-only">
+			{$_('footer-heart')}
+		</span>
 
 		<span lang="gl" class="italic">(e morriña pola miña terra)</span>
 

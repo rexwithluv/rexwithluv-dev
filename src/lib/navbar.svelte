@@ -84,8 +84,10 @@
 	<div class="flex items-center">
 		<a href={href(sections[0])} class="py-1 text-xs font-medium whitespace-nowrap md:text-sm">
 			<span class="hidden text-ink-soft min-[360px]:inline">~/</span>rexwithluv.dev<span
-				class="accent hidden min-[400px]:inline">{crumb}</span
+				class="accent hidden min-[400px]:inline"
 			>
+				{crumb}
+			</span>
 		</a>
 		<button
 			type="button"
@@ -126,7 +128,7 @@
 				: 'hidden'} absolute top-20 right-5 left-5 z-50 flex-col gap-1 border border-ink bg-paper p-3 shadow-[5px_5px_0_0_var(--accent-deco)] xl:static xl:flex xl:flex-row xl:items-center xl:gap-1 xl:border-0 xl:bg-transparent xl:p-0 xl:shadow-none"
 		>
 			{#each sections as section, i}
-				{@const active = current?.id === section.id}
+				{const active = $derived(current?.id === section.id)}
 				<a
 					href={href(section)}
 					data-color={section.color}
@@ -135,9 +137,9 @@
 						? 'bg-[var(--accent-bg)] font-bold text-[var(--accent-on)]'
 						: 'hover:bg-[var(--accent-soft)]'}"
 				>
-					<span aria-hidden="true" class={active ? '' : 'text-ink-soft group-hover:text-ink'}
-						>{String(i).padStart(2, '0')}</span
-					>
+					<span aria-hidden="true" class={active ? '' : 'text-ink-soft group-hover:text-ink'}>
+						{String(i).padStart(2, '0')}
+					</span>
 					{$_(`navbar.${section.id}`).toLowerCase()}
 				</a>
 			{/each}

@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { _, locale } from 'svelte-i18n';
-	import versions, { tagUrl } from '$lib/data/versions';
-	import PageHeader from '$lib/page-header.svelte';
+	import versions, { tagUrl } from '#lib/data/versions.ts';
+	import PageHeader from '#lib/page-header.svelte';
 
 	const month = (ym: string) => {
 		const [y, m] = ym.split('-').map(Number);
@@ -23,8 +23,8 @@
 
 <ol class="border-t-[1.5px] border-ink">
 	{#each versions as version}
-		{@const live = !version.url}
-		{@const external = version.url?.startsWith('http')}
+		{const live = $derived(!version.url)}
+		{const external = $derived(version.url?.startsWith('http'))}
 		<li
 			class="grid grid-cols-1 gap-3 border-b-[1.5px] border-ink px-2 py-6 md:grid-cols-[10rem_1fr_auto] md:items-center md:gap-8"
 		>
@@ -49,9 +49,9 @@
 						{/if}
 					{/if}
 					·
-					<a href={tagUrl(version.tag)} target="_blank" rel="noopener noreferrer" class="underline"
-						>{version.tag}</a
-					>
+					<a href={tagUrl(version.tag)} target="_blank" rel="noopener noreferrer" class="underline">
+						{version.tag}
+					</a>
 				</p>
 				<p class="mt-2 text-sm leading-relaxed md:text-base">{$_(`archive.${version.id}`)}</p>
 			</div>

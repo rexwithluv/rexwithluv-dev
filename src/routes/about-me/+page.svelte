@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { _ } from 'svelte-i18n';
-	import NextPage from '$lib/next-page.svelte';
-	import PageHeader from '$lib/page-header.svelte';
+	import NextPage from '#lib/next-page.svelte';
+	import PageHeader from '#lib/page-header.svelte';
 
 	const paragraphs = ['path', 'hobbies', 'crochet'] as const;
 </script>

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { _ } from 'svelte-i18n';
-	import sections, { href } from '$lib/data/sections';
+	import sections, { href } from '#lib/data/sections.ts';
 
 	const rest = sections.filter((s) => s.id !== 'home');
 </script>
@@ -39,8 +39,9 @@
 						<span
 							aria-hidden="true"
 							class="text-xs text-ink-soft group-hover:text-[var(--accent-on)]"
-							>{String(i + 1).padStart(2, '0')}</span
 						>
+							{String(i + 1).padStart(2, '0')}
+						</span>
 						<span class="flex-1 text-lg">{$_(`navbar.${section.id}`).toLowerCase()}</span>
 						<span aria-hidden="true" class="transition-transform group-hover:translate-x-1">→</span>
 					</a>
